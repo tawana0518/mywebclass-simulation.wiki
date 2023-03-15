@@ -65,7 +65,7 @@ There are several SEO requirements to consider during webpage development, inclu
 7. Technical SEO: Optimize your website's technical elements, such as site architecture, XML sitemap, and robots.txt file, to improve the crawl-ability and index-ability of your website by search engines.
 
 
-#Summary
+# Summary
 
 1. SEO: Search Engine Optimization, the process of optimizing a website to improve its visibility and ranking on search engine results pages (SERPs) with the goal of increasing organic traffic.
 
