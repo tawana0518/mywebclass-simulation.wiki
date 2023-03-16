@@ -1,42 +1,40 @@
 **What’s legal compliance:**
 
-Legal compliance for a webpage refers to ensuring that your webpage complies with all applicable laws and regulations to prevent liabilities. This can include both domestic and international laws, depending on where the webpage is accessible.
+Legal compliance for a webpage refers to ensuring that the webpage complies with all applicable laws and regulations to prevent liabilities. This can include both domestic and international laws, depending on where the webpage is accessible.
 
 **Business requirements:**
 
-The business requirements for legal compliance will depend on the industry, location, and type of business.  include:
+The business requirements for legal compliance will include:
 
-1. Establishing policies and procedures: Businesses should establish policies and procedures such as, data protection policies, accessibility policies, and other policies that ensure compliance with applicable laws.
+1. Establishing policies and procedures: Create policies and procedures that ensure compliance with applicable laws such as data protection policies, accessibility policies, and other relevant policies.
 
-2. Employee training: Employees should be trained on relevant laws and regulations and how to comply with them. 
+2. Monitoring compliance: Regularly monitor compliance through audits and implementing compliance checks.
 
-3. Monitoring compliance: Businesses should regularly monitor their compliance through conducting internal audits and implementing compliance checks.
-
-4. Maintaining documentation: Businesses should maintain documentation that demonstrates compliance including policies and procedures, training records, and other documentation. 
+3. Maintaining documentation: Keep documentation that demonstrates compliance including policies and procedures, and other relevant documentation.
 
 **Testing:**
 
-1. Accessibility testing: Businesses may be required to conduct accessibility testing to ensure compliance with accessibility laws, such as the Americans with Disabilities Act (ADA) in the United States. 
+Positive tests:
 
-2. Data protection testing: Businesses may be required to conduct data protection testing to ensure compliance with data protection laws, such as the General Data Protection Regulation (GDPR) in the European Union. 
+1. Check that the webpage has a clear privacy policy that explains how user data is collected, used, and protected, and complies with GDPR.
 
-3. Security testing: Businesses may conduct security testing to identify vulnerabilities on their webpage and ensure that appropriate measures are in place to protect against hacking, data breaches, and other security threats. 
+2. Test that the webpage uses cookie consent and management mechanisms for Google Analytics and other tracking technologies.
 
-4. Performance testing: Businesses may conduct performance testing to ensure that their webpage is accessible and responsive to users. 
+3. Verify that the webpage has the necessary agreements in place with third-party services, such as Google Analytics, to ensure GDPR compliance.
 
-5. Usability testing: Businesses may conduct usability testing to ensure that their webpage is user-friendly and meets the needs of their audience. 
+Negative tests:
+
+1. Test that the webpage does not collect or process user data without proper consent and adhering to GDPR guidelines.
+
+2. Check that the webpage does not use Google Analytics or other tracking technologies without proper consent and opt-out mechanisms for users.
 
 **Requirements:**
 
-here are certain legal requirements that a webpage must comply with. Some of the most important legal considerations for a webpage include:
+Privacy Policy: A clear and concise privacy policy that outlines how user data will be collected, used, and protected, in accordance with applicable data protection laws, such as GDPR and CCPA.
 
-Privacy Policy: If you collect any personal information from your visitors, you must have a privacy policy that outlines how you collect, use, and protect that information.
+Accessibility: The webpage should be accessible to users with disabilities, in compliance with accessibility guidelines such as the Web Content Accessibility Guidelines (WCAG).
 
-Copyright: Make sure that you are not infringing on anyone's copyrighted material when creating content for your webpage. This includes text, images, videos, and other media.
-
-Terms of Use: Your webpage should have clear terms of use that outline how visitors can use your site, what actions are prohibited, and what the consequences are for violating those terms.
-
-Accessibility: Your webpage should be accessible to people with disabilities, such as those with visual or hearing impairments. This includes providing alternative text for images, using proper headings and lists, and ensuring that your site can be navigated with a keyboard.
+Intellectual property: The webpage should not infringe on any copyrights, trademarks, or other intellectual property rights.
 
 Legal requirements are important for several reasons:
 
