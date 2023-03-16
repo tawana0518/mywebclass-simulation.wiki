@@ -1,6 +1,6 @@
 **Accessibility**
 
-refers to ensuring that the webpage is designed and developed in a way that allows all users, including those with disabilities or limitations, to access the content and use the website effectively. This can include:
+refers to ensuring that the webpage is designed and developed in a way that allows all users, including those with disabilities or limitations, to access the content and use the website effectively. 
 
 Providing alternative text for images: Users with visual impairments may rely on screen readers to access webpage content. Alternative text (alt text) provides a description of images, which is read by screen readers to help users understand the content of the images.
 
@@ -14,18 +14,38 @@ Structuring content with headings: Screen readers use headings to navigate the s
 
 These are just a few examples of accessibility considerations for a basic webpage. It's important to ensure that your website is accessible to all users, regardless of their abilities or limitations.
 
-**Requirements for Accessibility:**
+**Business and legal Requirements for Accessibility:**
 
-Legal Compliance: Depending on your jurisdiction, your business may be required by law to ensure that your website is accessible to users with disabilities. It's important to check the accessibility requirements in your region and ensure that your website meets these standards.
+Compliance with Laws and Standards: Businesses must ensure that their websites are in compliance with laws and accessibility standards, such as the Americans with Disabilities Act (ADA)
 
-User Experience: Ensuring that your website is accessible to users with disabilities can improve the user experience for all users. This can increase customer satisfaction, engagement, and loyalty.
+Non-Discrimination: Websites must be designed and developed in a way that does not discriminate against people with disabilities.
 
-Brand Image: Accessibility is increasingly becoming a factor in the overall reputation and image of businesses. Demonstrating a commitment to accessibility can enhance your brand image and appeal to a wider audience.
+Accessible Design: Websites must be designed with accessibility in mind, including using proper color contrasts, providing alternative text for images and videos, and ensuring that the website is navigable with a keyboard.
+
+Accessibility Policy: Businesses should have an accessibility policy that outlines their commitment to accessibility.
+
+**Positive testing:**
+
+Positive tests for making a website accessible include testing that the website meets technical standards such as WCAG 2.1 Level AA, verifying that the website is designed inclusively and does not discriminate against individuals with disabilities, testing that the website design is accessible, and verifying that the business has an accessibility policy in place that is prominently displayed, regularly reviewed, and updated as needed to reflect changes in laws and standards.
+
+**Negative tests:**
+
+Negative tests for making a website accessible include testing that the website does not meet technical standards, verifying that the website design is exclusive and discriminatory against individuals with disabilities, testing that the website design is not accessible, and verifying that the business does not have an accessibility policy in place or that the policy is not regularly reviewed and updated to reflect changes in laws and standards. These negative tests can help businesses identify areas of non-compliance and take corrective measures.
+
 
 **Testing Requirements for Accessibility:**
 
-Conducting an Accessibility Audit: An accessibility audit involves a comprehensive review of your website to identify any accessibility barriers. This can include testing for keyboard navigation, color contrast, alt text, and other accessibility considerations.
+Some basic tools and technologies that can be useful for ensuring website accessibility on a basic webpage include:
 
-Testing with Assistive Technology: Assistive technology, such as screen readers, can be used to test the accessibility of your website. This involves simulating the experience of users with disabilities to identify any issues or barriers.
+Screen readers, to test the website's accessibility for users with visual impairments such as JAWS or NVDA. 
 
-Ongoing Testing and Maintenance: Accessibility is an ongoing process, and it's important to regularly test your website and make updates as needed to ensure that it remains accessible to all users. This can involve testing new features or updates before they are launched to ensure that they are accessible.
+Keyboard navigation tools, to test the website's accessibility for users who cannot use a mouse.
+
+Color contrast analyzers, to test the website's accessibility for users with color vision impairments, such as WebAIM's Color Contrast Checker
+
+Accessibility testing tools, such as Lighthouse in Google Chrome's DevTools to identify and fix accessibility issues on the website. 
+
+
+Accessible design and development frameworks, such as Bootstrap to provide pre-built components and patterns for accessible website design.
+
+Documentation and policy templates, to help businesses create and maintain accessibility policies and documentation.
