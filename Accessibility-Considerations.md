@@ -1,6 +1,6 @@
 **Accessibility**
 
-refers to ensuring that the webpage is designed and developed in a way that allows all users, including those with disabilities or limitations, to access the content and use the website effectively. 
+refers to ensuring that the webpage is designed and developed in a way that allows all users, including those with disabilities or limitations, to access the content and use the website effectively. This could include:
 
 Providing alternative text for images: Users with visual impairments may rely on screen readers to access webpage content. Alternative text (alt text) provides a description of images, which is read by screen readers to help users understand the content of the images.
 
