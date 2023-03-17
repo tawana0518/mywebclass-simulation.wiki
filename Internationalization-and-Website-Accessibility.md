@@ -1,15 +1,19 @@
 
 # Internationalization and Website Accessibility
-Internationalization, or i18n, is the process of designing and developing a website to be inclusive and accessible for users from diverse linguistic, cultural, and geographic backgrounds. The goal of internationalization is to create a website that can be easily translated into multiple languages, and to provide a user-friendly interface that is easy to navigate and use, regardless of the user's location or potential disabilities. By following internationalization guidelines, website developers can ensure that their websites are accessible to the widest possible audience, including those who speak different languages, have different cultural backgrounds, or face accessibility barriers.
+
+Internationalization is the process of designing and developing a website to be inclusive and accessible for users from diverse linguistic, cultural, and geographic backgrounds. The goal of internationalization is to create a website that can be easily translated into multiple languages, and to provide a user-friendly interface that is easy to navigate and use, regardless of the user's location or potential disabilities. By following internationalization guidelines, website developers can ensure that their websites are accessible to the widest possible audience, including those who speak different languages, have different cultural backgrounds, or face accessibility barriers.
 
 ## Key Concepts in Internationalization
 There are several key concepts to understand when designing a website for internationalization. These include:
 
-### Localization: This refers to the process of adapting the content and design of a website to meet the needs of a specific region or culture. Localization involves translating text, adapting images, and adjusting layout and design elements to fit the preferences and expectations of users in different regions.
+### Localization: 
+This refers to the process of adapting the content and design of a website to meet the needs of a specific region or culture. Localization involves translating text, adapting images, and adjusting layout and design elements to fit the preferences and expectations of users in different regions.
 
-### Internationalization standards: Internationalization standards provide guidelines and best practices for designing websites that can be easily translated and localized. Examples of internationalization standards include Unicode for character encoding, and the World Wide Web Consortium's (W3C) Internationalization Activity, which provides guidance on language and cultural support, text layout, and font selection.
+### Internationalization standards: 
+Internationalization standards provide guidelines and best practices for designing websites that can be easily translated and localized. Examples of internationalization standards include Unicode for character encoding, and the World Wide Web Consortium's (W3C) Internationalization Activity, which provides guidance on language and cultural support, text layout, and font selection.
 
-### Accessibility: Accessibility refers to designing websites that can be used by people with a range of disabilities. This includes designing for users with visual impairments, hearing impairments, cognitive impairments, and motor impairments. Accessibility guidelines include the Web Content Accessibility Guidelines (WCAG), which provide guidance on creating websites that are accessible to users with disabilities.
+### Accessibility: 
+Accessibility refers to designing websites that can be used by people with a range of disabilities. This includes designing for users with visual impairments, hearing impairments, cognitive impairments, and motor impairments. Accessibility guidelines include the Web Content Accessibility Guidelines (WCAG), which provide guidance on creating websites that are accessible to users with disabilities.
 
 ## Benefits of Internationalization
 There are several key benefits to designing a website for internationalization. These include:
