@@ -8,8 +8,6 @@ There are several key concepts to understand when designing a website for intern
 
 * **Internationalization standards**: Internationalization standards provide guidelines and best practices for designing websites that can be easily translated and localized. Examples of internationalization standards include Unicode for character encoding, and the World Wide Web Consortium's (W3C) Internationalization Activity, which provides guidance on language and cultural support, text layout, and font selection.
 
-* **Accessibility**: Accessibility refers to designing websites that can be used by people with a range of disabilities. This includes designing for users with visual impairments, hearing impairments, cognitive impairments, and motor impairments. Accessibility guidelines include the Web Content Accessibility Guidelines (WCAG), which provide guidance on creating websites that are accessible to users with disabilities.
-
 ## Benefits of Internationalization
 There are several key benefits to designing a website for internationalization. These include:
 
