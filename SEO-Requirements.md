@@ -12,35 +12,26 @@ A positive test for the business requirement would involve monitoring key SEO me
 
 A successful positive test will confirm that the basic SEO practices have been effectively implemented, including:
 
-Keyword research
-
-Meta tags
-
-URL structure
-
-Mobile-friendliness
-
-Fast load times
+* Keyword research
+* Meta tags
+* URL structure
+* Mobile-friendliness
+* Fast load times
 
 # Negative Tests for SEO Requirements
 
 Negative tests for the business requirement involve intentionally implementing poor SEO practices
 
-Keyword stuffing: Overusing keywords in the content, titles, or meta tags
-
-Missing meta tags: Omitting important meta tags like title tags and meta descriptions from your web pages.
-
-Poor mobile responsiveness: Designing the website without mobile responsiveness
+* Keyword stuffing: Overusing keywords in the content, titles, or meta tags
+* Missing meta tags: Omitting important meta tags like title tags and meta descriptions from your web pages.
+* Poor mobile responsiveness: Designing the website without mobile responsiveness
 
 # Tools/Technologies for Implementation/Testing for SEO Requirements
 
-Playwright: Automate browser testing for website load times and broken links detection.
-
-Lighthouse: Audit web pages for SEO issues, mobile responsiveness, and slow-loading pages.
-
-Bootstrap: Implement a mobile-friendly design for your website to ensure responsiveness.
-
-Google Analytics: Monitor organic search traffic, bounce rate, conversion rate, and user behavior to gauge the impact of SEO practices.
+* Playwright: Automate browser testing for website load times and broken links detection.
+* Lighthouse: Audit web pages for SEO issues, mobile responsiveness, and slow-loading pages.
+* Bootstrap: Implement a mobile-friendly design for your website to ensure responsiveness.
+* Google Analytics: Monitor organic search traffic, bounce rate, conversion rate, and user behavior to gauge the impact of SEO practices.
 
 # Summary
 
