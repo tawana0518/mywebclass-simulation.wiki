@@ -12,30 +12,4 @@
 
 **Run the tests**: Finally, run your tests
 
-# Example of a Playwright Test
-
-const { chromium } = require('playwright');
-
-describe('Example Test Suite', () => {
-  let browser;
-  let page;
-
-  beforeAll(async () => {
-    browser = await chromium.launch();
-    page = await browser.newPage();
-  });
-
-  afterAll(async () => {
-    await browser.close();
-  });
-
-  test('Example Test Case', async () => {
-    await page.goto('https://example.com');
-    const title = await page.title();
-    expect(title).toBe('Example Domain');
-  });
-});
-
-This test opens the example.com website and verifies that the title of the page is "Example Domain".
-
 
