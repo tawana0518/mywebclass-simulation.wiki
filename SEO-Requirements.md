@@ -28,10 +28,7 @@ Negative tests for the business requirement involve intentionally implementing p
 
 # Tools/Technologies for Implementation/Testing for SEO Requirements
 
-* Playwright: Automate browser testing for website load times and broken links detection.
-* Lighthouse: Audit web pages for SEO issues, mobile responsiveness, and slow-loading pages.
-* Bootstrap: Implement a mobile-friendly design for your website to ensure responsiveness.
-* Google Analytics: Monitor organic search traffic, bounce rate, conversion rate, and user behavior to gauge the impact of SEO practices.
+Playwright tests and Lighthouse reports can be used together to test and optimize a website's SEO. Playwright tests simulate user interactions to test website functionality, while Lighthouse generates reports on performance, accessibility, best practices, and SEO. Together, they help ensure that a website meets SEO best practices and is optimized for search engines, improving visibility and organic traffic.
 
 # Summary
 
