@@ -61,12 +61,4 @@ Multilingual URLs: Test that the webpage is not displaying incorrect content whe
 
 ## Tools and Technologies for implementation and testing:
 
-Internationalization Libraries and Frameworks: There are many libraries and frameworks available that can help with the implementation of internationalization on a webpage, such as i18next, Globalize, and Intl.js.
-
-Translation Management Tools: There are also many tools available to help with translation management, such as Transifex, Crowdin, and Phrase. These tools can help manage translation workflows, track progress, and ensure consistency across translations.
-
-Automated Testing Tools: There are automated testing tools available specifically for internationalization testing, such as i18n-check, ICU Message Checker, and BabelChecker. These tools can help identify potential issues with internationalization on a webpage and ensure that it functions as intended across different languages and locales.
-
-Browser Developer Tools: Many web browsers, such as Google Chrome and Firefox, have built-in developer tools that can help with testing internationalization. For example, these tools can be used to inspect and modify HTTP headers, test the rendering of different languages, and check for correct character encoding.
-
-Accessibility Testing Tools: Accessibility testing tools, such as Wave, aXe, and Accessibility Insights, can be useful for testing the accessibility of internationalized webpages for users with disabilities.
+**Playwright Test**: It is a testing framework that allows you to write end-to-end tests for web applications using JavaScript or TypeScript. Playwright Test provides a simple and powerful API for automating user interactions and assertions, making it ideal for testing internationalization.
