@@ -31,6 +31,14 @@ When designing a website for internationalization, there are several key conside
 ## Conclusion
 Internationalization is an essential aspect of website design and development, as it ensures that websites are inclusive and accessible for users from diverse linguistic, cultural, and geographic backgrounds. 
 
+**In general, adding support for internationalization to a webpage involves the following steps:**
+
+* Identify all text, images, and multimedia content on the webpage that need to be translated into different languages.
+* Modify the webpage's code to enable the display of different languages based on user preferences.
+* Update the webpage's design and layout to ensure that translated content fits properly and is readable for users in different languages.
+* Test the webpage's functionality and appearance in different languages to ensure that it is fully functional and user-friendly.
+* The amount of changes required in each of these steps will vary depending on the webpage, but in general, significant changes to the code and design of each webpage will be needed in order to fully support internationalization.
+
 ## Business requirements:
 
 Expand reach: The primary business requirement for internationalizing a webpage is likely to be expanding the reach of the business to new markets. By making the webpage accessible in multiple languages
