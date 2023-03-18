@@ -32,7 +32,7 @@ Playwright tests and Lighthouse reports can be used together to test and optimiz
 
 # Summary
 
-SEO (Search Engine Optimization) aims to improve a website's visibility and ranking on search engine results pages (SERPs) to attract more traffic, generate leads, and increase revenue. It involves techniques such as keyword research, on-page optimization, link building, content creation, and technical optimization. To test SEO requirements, positive tests monitor key metrics to ensure effective implementation of SEO strategies, while negative tests intentionally use poor SEO practices. Tools and technologies for testing SEO include Playwright for automated browser testing, Lighthouse for web page auditing, Bootstrap for mobile-friendly design, and Google Analytics for monitoring key performance metrics.
+SEO (Search Engine Optimization) aims to improve a website's visibility and ranking on search engine results pages (SERPs) to attract more traffic, generate leads, and increase revenue. It involves techniques such as keyword research, on-page optimization, link building, content creation, and technical optimization. To test SEO requirements, positive tests monitor key metrics to ensure effective implementation of SEO strategies, while negative tests intentionally use poor SEO practices. Tools and technologies for testing SEO include Playwright for automated browser testing and Lighthouse for web page auditing.
 
 
 
