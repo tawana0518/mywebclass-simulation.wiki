@@ -35,9 +35,10 @@ Negative tests for making a website accessible include testing that the website 
 
 Some basic tools and technologies that can be useful for ensuring website accessibility on a basic webpage include:
 
-* Screen readers, to test the website's accessibility for users with visual impairments such as JAWS or NVDA. 
-* Keyboard navigation tools, to test the website's accessibility for users who cannot use a mouse.
 * Color contrast analyzers, to test the website's accessibility for users with color vision impairments, such as WebAIM's Color Contrast Checker
+
 * Accessibility testing tools, such as Lighthouse in Google Chrome's DevTools to identify and fix accessibility issues on the website. 
+
 * Accessible design and development frameworks, such as Bootstrap to provide pre-built components and patterns for accessible website design.
+
 * Documentation and policy templates, to help businesses create and maintain accessibility policies and documentation.
