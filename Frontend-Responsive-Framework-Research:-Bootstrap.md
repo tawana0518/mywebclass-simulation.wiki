@@ -32,6 +32,9 @@ Pre-built components like Navbar, Buttons, and Forms are available in Bootstrap.
 To learn more about Bootstrap and its features, consult the [official Bootstrap documentation](https://getbootstrap.com/docs/5.1/getting-started/introduction/). This resource provides in-depth explanations and examples of how to use the grid system, components, and utility classes.
 
 ## Recommendations for Improvements
+
+The below recommendations aim is to improve the current implementation and overall responsiveness of the mywebclass website. By customizing Bootstrap, using responsive utility classes, leveraging more Bootstrap components, and optimizing images and media, we can enhance the user experience and ensure that mywebclass website adapts well to different screen sizes and devices.
+
 * Customize Bootstrap: Create a custom SCSS file to override Bootstrap's default variables and styles. This will help you tailor the design to your project's needs while maintaining the benefits of the Bootstrap framework.
 * Use responsive utility classes: Utilize responsive utility classes to show, hide, or adjust the styling of elements based on screen size.
 * Leverage more Bootstrap components: Explore and integrate additional Bootstrap components like cards, accordions, and carousels to improve the user interface and interactivity of your website.
