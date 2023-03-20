@@ -10,7 +10,7 @@ Before you begin, make sure you have the following software installed on your co
 
 1. Clone the project repository from GitHub 
     
-   *<code>* > SSH > COPY link
+   code > SSH > COPY link
     
 2. Open PyCharm and create a new project from the cloned repository:
 
@@ -18,16 +18,18 @@ Before you begin, make sure you have the following software installed on your co
 
 3. Install npm
 
-  Open a terminal window in PyCharm (View > Tool Windows > Terminal).
+  Open a terminal window in PyCharm (View > Tool Windows > Terminal)
+
   Type the following command to install npm: npm install
 
 4. Start npm
 
    Type the following command to start npm: npm start
 
-Localhost:3000 will begin running in Internet window. 
+   Localhost:3000 will begin running in Internet window. 
 
 5. Install playwright
+
    Type the following command to install playwright: npx install playwright
 
 6. Start Chromium window to begin recording Playwright Test
