@@ -2,7 +2,7 @@ Bootstrap is a popular open-source CSS framework that makes it easy to build res
 
 ## Current Implementation of Bootstrap in MyWebClass:
 
-The current implementation of Bootstrap in MyWebClass is based on the index.html, main.js, and styles.scss files you provided. Here's an overview of the Bootstrap usage within these files:
+The current implementation of Bootstrap in MyWebClass is based on the index.html, main.js, and styles.scss files provided. Here's an overview of the Bootstrap usage within these files:
 
 ### 1. index.html:
 
