@@ -17,7 +17,9 @@ To install and run the MyWebClass-simulation project, please follow these steps:
 
 3. Install npm by opening a terminal window in PyCharm (View > Tool Windows > Terminal) and typing the following command: npm install
 
-4. Start npm by typing the following command: npm start. This will start the local server and open the project in your default browser at http://localhost:3000/.
+4. Start npm by typing the following command: npm start. 
+
+     This will start the local server and open the project in your default browser at http://localhost:3000/.
 
 5. Install Playwright by typing the following command: npx install playwright.
 
