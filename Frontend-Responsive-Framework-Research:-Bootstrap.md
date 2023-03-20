@@ -44,19 +44,19 @@ The following recommendations aim to improve the current implementation and over
 
 ## Positive and negative test cases:
 
-### Improve Accessibility
+### 1. Improve Accessibility
 
 **Positive Test Cases:**
 * Test whether the website has proper aria-* attributes for relevant elements.
 * Test whether the website uses semantic HTML tags (e.g., <header>, <nav>, <main>, <footer>).
 * Test whether keyboard navigation works correctly on the website, including focus states and tab order.
 
-Negative Test Cases:
+**Negative Test Cases:**
 * Test whether the website lacks aria-* attributes for relevant elements.
 * Test whether the website uses non-semantic HTML tags (e.g., multiple <div> elements instead of semantic tags).
 * Test whether keyboard navigation is broken or improperly implemented, resulting in an inaccessible user experience.
 
-### Optimize Images
+### 2. Optimize Images
 
 **Positive Test Cases:**
 * Test whether images are compressed and have reduced file sizes without significant loss of quality.
@@ -66,7 +66,7 @@ Negative Test Cases:
 * Test whether images are not compressed and have large file sizes, resulting in slower loading times.
 * Test whether the website's loading time remains slow even after compressing images.
 
-### Customize Bootstrap
+### 3. Customize Bootstrap
 
 **Positive Test Cases:**
 * Test whether the scss/styles.scss file has been updated to override Bootstrap's default styles.
@@ -76,7 +76,7 @@ Negative Test Cases:
 * Test whether the scss/styles.scss file has not been updated or fails to override Bootstrap's default styles.
 * Test whether the website still uses Bootstrap's default styles without any customization.
 
-### Update Bootstrap Components
+### 4. Update Bootstrap Components
 
 **Positive Test Cases:**
 * Test whether the website uses the latest version of Bootstrap components.
@@ -86,7 +86,7 @@ Negative Test Cases:
 * Test whether the website uses deprecated or older versions of Bootstrap components.
 * Test whether the updated Bootstrap components cause issues or do not function correctly on the website.
 
-### Mobile-First Approach
+### 5. Mobile-First Approach
 
 **Positive Test Cases:**
 * Test whether the website layout and user experience are optimized for smaller screens (mobile devices).
