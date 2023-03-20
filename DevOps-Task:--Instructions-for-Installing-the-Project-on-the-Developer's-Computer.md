@@ -18,9 +18,9 @@ Before you begin, make sure you have the following software installed on your co
 
 3. Install npm
 
-  Open a terminal window in PyCharm (View > Tool Windows > Terminal)
+   Open a terminal window in PyCharm (View > Tool Windows > Terminal)
 
-  Type the following command to install npm: npm install
+   Type the following command to install npm: npm install
 
 4. Start npm
 
