@@ -1,16 +1,16 @@
 # Prerequisites
 Before you begin, make sure you have the following software installed on your computer:
 
-GitHub (a code hosting platform for version control and collaboration)
-Git (for version control)
-PyCharm (for writing and running Python code)
-Node.js (which includes npm, for running Playwright Test)
+* GitHub (a code hosting platform for version control and collaboration)
+* Git (for version control)
+* PyCharm (for writing and running Python code)
+* Node.js (which includes npm, for running Playwright Test)
 
 # Installation
 
 1. Clone the project repository from GitHub 
     
-   <code> > SSH > COPY link
+   *<code>* > SSH > COPY link
     
 2. Open PyCharm and create a new project from the cloned repository:
 
