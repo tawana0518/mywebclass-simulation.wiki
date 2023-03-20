@@ -33,7 +33,7 @@ In summary, the current implementation of Bootstrap in MyWebClass involves impor
 
 To learn more about Bootstrap and its features, consult the [official Bootstrap documentation](https://getbootstrap.com/docs/5.1/getting-started/introduction/). This resource provides in-depth explanations and examples of how to use the grid system, components, and utility classes.
 
-## Recommendations for Improvements
+## Business Requirements (Recommendations for Improvements)
 
 The following recommendations aim to improve the current implementation and overall responsiveness of the MyWebClass website. By customizing Bootstrap, using responsive utility classes, leveraging more Bootstrap components, and optimizing images and media, we can enhance the user experience and ensure that the MyWebClass website adapts well to different screen sizes and devices.
 
