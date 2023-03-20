@@ -23,7 +23,7 @@ The Bootstrap Grid System is used in our project to create a responsive layout. 
 ### 3. Bootstrap Utility Classes
 Bootstrap provides a set of utility classes that make it easy to apply common styling to elements. For example, the text-center class can be used to center align text:
 
-<h1 class="text-center">Welcome to My Website</h1>
+<  h1 class="text-center">Welcome to My Website</h1 >
 
 ### 4. Bootstrap Components
 Pre-built components like Navbar, Buttons, and Forms are available in Bootstrap. These components are already styled and can be easily integrated into the project. Examples include elements with classes like navbar, btn, or form-control.
