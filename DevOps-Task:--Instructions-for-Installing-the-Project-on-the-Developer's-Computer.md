@@ -1,40 +1,29 @@
 # Prerequisites
-Before you begin, make sure you have the following software installed on your computer:
 
-* GitHub (a code hosting platform for version control and collaboration)
-* Git (for version control)
-* PyCharm (for writing and running Python code)
-* Node.js (which includes npm, for running Playwright Test)
+Please ensure that you have the required software installed on your computer before proceeding:
+
+GitHub: a code hosting platform for version control and collaboration
+Git: a version control system
+PyCharm: an integrated development environment (IDE) for writing and running Python code
+Node.js: a JavaScript runtime that includes npm, a package manager for installing dependencies and running Playwright Test.
 
 # Installation
 
-1. Clone the project repository from GitHub 
-    
-   code > SSH > COPY link
-    
-2. Open PyCharm and create a new project from the cloned repository:
+To install and run the MyWebClass-simulation project, please follow these steps:
 
-   Click on Get from VCS > Paste cloned SSH link > Clone
+Clone the project repository from GitHub using the SSH link provided.
 
-3. Install npm
+Open PyCharm and create a new project from the cloned repository by clicking on "Get from VCS", pasting the SSH link, and cloning the repository.
 
-   Open a terminal window in PyCharm (View > Tool Windows > Terminal)
+Install npm by opening a terminal window in PyCharm (View > Tool Windows > Terminal) and typing the following command: npm install
 
-   Type the following command to install npm: npm install
+Start npm by typing the following command: npm start. This will start the local server and open the project in your default browser at http://localhost:3000/.
 
-4. Start npm
+Install Playwright by typing the following command: npx install playwright.
 
-   Type the following command to start npm: npm start
+To record a Playwright test, start a Chromium window by typing the following command: npx playwright codegen localhost:3000.
 
-   Localhost:3000 will begin running in Internet window. 
-
-5. Install playwright
-
-   Type the following command to install playwright: npx install playwright
-
-6. Start Chromium window to begin recording Playwright Test
-
-   Type the following command to start playwright test: npx playwright codegen localhost:3000
+By following these steps, you should be able to successfully install and run the MyWebClass-simulation project on your local machine.
 
 
 
