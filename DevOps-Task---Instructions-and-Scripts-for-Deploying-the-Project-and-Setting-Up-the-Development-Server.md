@@ -51,7 +51,6 @@ npm install
 
 4. Start npm by typing the following command: npm start
 
-5. 
 This will start the local server and open the project in your default browser at http://localhost:3000/.
 
 5. Install Playwright by typing the following command: npx install playwright
