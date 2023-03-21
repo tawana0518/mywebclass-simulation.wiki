@@ -70,3 +70,50 @@ We may update this privacy policy from time to time. Any changes will be posted 
 Contact Us
 
 If you have any questions or concerns about our privacy policy or the handling of your personal information, please contact us at NJIT.edu.
+
+`import { test, expect } from '@playwright/test'
+
+test('Privacy Policy', async ({ page }) => {
+  await page.goto('http://localhost:3000/')
+  
+  // Check if the privacy policy is displayed on the homepage
+  const privacyPolicyDisplayed = await page.isVisible('text=Privacy Policy')
+  expect(privacyPolicyDisplayed).toBeTruthy()
+
+  // Click the "Content Template" link
+  await page.click('text=Content Template')
+
+  // Check if the privacy policy is displayed on the Content Template page
+  const privacyPolicyDisplayedOnContentTemplate = await page.isVisible('text=Privacy Policy')
+  expect(privacyPolicyDisplayedOnContentTemplate).toBeTruthy()
+
+  // Click the "Section 3" link
+  await page.click('text=Section 3')
+
+  // Check if the privacy policy is displayed on the Section 3 page
+  const privacyPolicyDisplayedOnSection3 = await page.isVisible('text=Privacy Policy')
+  expect(privacyPolicyDisplayedOnSection3).toBeTruthy()
+})
+`
+
+`import { test, expect } from '@playwright/test';
+
+test('Privacy Policy', async ({ page }) => {
+  await page.goto('http://localhost:3000/');
+  await page.getByRole('button', { name: 'Agree', exact: true }).click();
+
+  // Retrieve the privacyPolicyAgreed item from local storage
+  const privacyPolicyAgreed = await page.evaluate(() => {
+    return localStorage.getItem('privacyPolicyAgreed');
+  });
+
+  // Check if privacyPolicyAgreed is set in local storage
+  expect(privacyPolicyAgreed).toBeTruthy();
+
+  // Click the "Content Template" link
+  await page.getByRole('link', { name: 'Content Template' }).click();
+
+  // Click the "Section 3" link
+  await page.getByRole('link', { name: 'Section 3' }).click();
+});
+`
