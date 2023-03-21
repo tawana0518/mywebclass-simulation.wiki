@@ -14,7 +14,6 @@ Add a cookie banner or consent management tool to your website that informs user
 Update your privacy policy to include information about the data you collect, how it is used, and who it is shared with.
 
 ## required code
-
 Below is the Google tag for this account. Copy and paste it in the code of every page of your website, immediately after the <head> element. Don’t add more than one Google tag to each page.
 
 `<!-- Google tag (gtag.js) -->
