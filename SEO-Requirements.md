@@ -15,7 +15,6 @@ A successful positive test will confirm that the basic SEO practices have been e
 * Keyword research
 * Meta tags
 * URL structure
-* Mobile-friendliness
 * Fast load times
 
 # Negative Tests for SEO Requirements
