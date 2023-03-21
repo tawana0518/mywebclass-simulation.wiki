@@ -115,5 +115,4 @@ git push
 
 Rerun a GitHub Workflow under Action to deploy the website.
 
-By following these updated steps, you'll provide comprehensive instructions for setting up your project locally in PyCharm, running Playwright tests, and deploying it to GitHub Pages.
 
