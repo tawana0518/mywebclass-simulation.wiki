@@ -15,6 +15,8 @@ Update your privacy policy to include information about the data you collect, ho
 
 ## required code
 
+Below is the Google tag for this account. Copy and paste it in the code of every page of your website, immediately after the <head> element. Don’t add more than one Google tag to each page.
+
 `<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8RFD9BKS93"></script>
 <script>
