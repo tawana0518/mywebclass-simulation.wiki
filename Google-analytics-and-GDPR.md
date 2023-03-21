@@ -12,3 +12,15 @@ Configure the tracking code to collect the data you want and set up goals and co
 Add a cookie banner or consent management tool to your website that informs users about the use of cookies and tracking technologies and allows them to give their consent.
 
 Update your privacy policy to include information about the data you collect, how it is used, and who it is shared with.
+
+## required code
+
+`<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8RFD9BKS93"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-8RFD9BKS93');
+</script>`
