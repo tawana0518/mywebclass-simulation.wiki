@@ -99,7 +99,20 @@ git add .github/workflows/deploy.yml
 git commit -m "Add GitHub Actions workflow for deploying to GitHub Pages"
 git push
 
+# Setting Up the Development Server
 
+Enable GitHub Pages in your repository settings:
+
+5.1. Go to the repository's settings page on GitHub (https://github.com/tawana0518/mywebclass-simulation/settings).
+
+5.2. Scroll down to the "GitHub Pages" section.
+
+5.3. Under Build and Deployment, set the Source to GitHub Actions.
+
+Rerun a GitHub Workflow under Action to deploy the website.
+
+
+By following these updated steps, you'll provide comprehensive instructions for setting up your project locally in PyCharm, running Playwright tests, and deploying it to GitHub Pages.
 
 
 
