@@ -4,7 +4,7 @@ SEO (Search Engine Optimization) aims to enhance a website's visibility and rank
 
 # What is the business requirement for SEO?
 
-The business requirement for SEO is to improve the visibility and ranking of the website in search engine results pages (SERPs) in order to attract more traffic, generate leads, and increase revenue. To ensure basic SEO for a simple website, you need to conduct keyword research and use relevant meta tags, a simple and descriptive URL structure, a mobile-friendly design, and ensure your website loads quickly. You should also optimize your website's content for search engines, link your website's pages together using relevant anchor text, and build quality backlinks from other relevant websites. SEO is an ongoing process, so continuous optimization is needed to improve your website's search engine rankings.
+The business requirement for SEO is to improve the visibility and ranking of the website in search engine results pages (SERPs) in order to attract more traffic, generate leads, and increase revenue. To ensure basic SEO for a simple website, you need to conduct keyword research and use relevant meta tags, a simple and descriptive URL structure, and ensure your website loads quickly. You should also optimize your website's content for search engines, link your website's pages together using relevant anchor text, and build quality backlinks from other relevant websites. SEO is an ongoing process, so continuous optimization is needed to improve your website's search engine rankings.
 
 # Positive Tests Needed for SEO Requirements
 
@@ -23,7 +23,6 @@ Negative tests for the business requirement involve intentionally implementing p
 
 * Keyword stuffing: Overusing keywords in the content, titles, or meta tags
 * Missing meta tags: Omitting important meta tags like title tags and meta descriptions from your web pages.
-* Poor mobile responsiveness: Designing the website without mobile responsiveness
 
 # Tools/Technologies for Implementation/Testing for SEO Requirements
 
