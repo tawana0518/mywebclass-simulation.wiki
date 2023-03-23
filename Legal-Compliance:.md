@@ -10,11 +10,8 @@ Legal compliance for a webpage refers to ensuring that the webpage complies with
 
 * Obtain explicit user consent: Implement a cookie consent banner or pop-up that informs users of the use of cookies and requires their explicit consent before any cookies are stored. This can be achieved using a JavaScript library such as Cookie Consent or any other similar tools.
 
-* Provide user access and erasure rights: Implement features that allow users to request access, correction, or deletion of their personal data. This can be a web form, an email address, or a customer support channel.
 
-* Implement security measures: Use HTTPS/SSL encryption to secure user data in transit and apply best practices in securing servers and databases where user data is stored.
-
-**Google Analytics Consent:** Google Analytics is a web analytics tool that allows website owners to track user behavior on their website. However, since Google Analytics collects user data, it is subject to GDPR and requires user consent.
+**Google Analytics Consent:** Google Analytics is a web analytics tool that allows website owners to track user behavior on their website. However, since Google Analytics collects user data, it is subject to GDPR and requires user consent. Google analytics is in privacy policy. 
 
 Requirements:
 
@@ -70,21 +67,3 @@ We may update this privacy policy from time to time. Any changes will be posted 
 Contact Us
 
 If you have any questions or concerns about our privacy policy or the handling of your personal information, please contact us at NJIT.edu.
-
-## Test code:
-
-`/* global localStorage */
-import { test, expect } from '@playwright/test'
-
-test('test', async ({ page }) => {
-  await page.goto('http://localhost:3000/privacy.html')
-  await page.getByRole('button', { name: 'Agree', exact: true }).click()
-
-  // Retrieve the privacyPolicyAgreed item from local storage
-  const privacyPolicyAgreed = await page.evaluate(() => {
-    return localStorage.getItem('privacyPolicyAgreed')
-  })
-
-  // Check if privacyPolicyAgreed is set in local storage
-  expect(privacyPolicyAgreed).toBeTruthy()
-})`
