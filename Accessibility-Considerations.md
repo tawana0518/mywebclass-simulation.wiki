@@ -41,24 +41,6 @@ Some basic tools and technologies that can be useful for ensuring website access
 
 * Label element for newsletter input: Used a label element to associate the form input with its purpose
 
-## Code:
-
-`const { test, expect } = require('@playwright/test')
-
-test('MyWebClass.org has alt text on images and label element for newsletter input', async ({ page }) => {
-  // Check for alt text on images
-  await page.goto('http://localhost:3000/')
-  const images = await page.$$('img')
-  for (const image of images) {
-    const alt = await image.getAttribute('alt')
-    expect(alt).toBeTruthy()
-  }
-
-  // Check for label element for newsletter input
-  const label = await page.$('label[for="newsletter1"]')
-  expect(label).toBeTruthy()
-})`
-
 ## Later testing
 
 * Accessibility testing tools, such as Lighthouse in Google Chrome's DevTools to identify and fix accessibility issues on the website. 
