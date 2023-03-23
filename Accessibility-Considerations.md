@@ -4,6 +4,8 @@ Accessibility refers to ensuring that the webpage is designed and developed in a
 
 * **Using descriptive link text**: Users with disabilities may navigate webpages using only the keyboard, rather than a mouse. Descriptive link text helps these users understand where links will take them and why they should click on them.
 
+## Later research: 
+
 * **Ensuring proper contrast**: Users with visual impairments may have difficulty seeing text if there is not enough contrast between the text and background. Ensuring proper contrast makes it easier for all users to read and understand the content on the webpage.
 
 * **Providing captions and transcripts for multimedia content**: Users with hearing impairments may rely on captions or transcripts to understand audio or video content on the webpage.
