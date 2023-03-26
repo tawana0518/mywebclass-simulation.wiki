@@ -24,11 +24,42 @@ These are just a few examples of accessibility considerations for a basic webpag
 
 * **Accessibility Policy**: Businesses should have an accessibility policy that outlines their commitment to accessibility.
 
+By addressing these requirements, Ensure that  the accessibility of MyWebClass.Org, making it more usable for individuals with disabilities and those using assistive technologies.
+
+Add aria-* attributes: Provide more information to assistive technologies by adding appropriate aria-* attributes to elements like the navigation menu and other interactive components.
+
+Ensure proper keyboard navigation: Make sure users can navigate through the website using only the keyboard, and that the focus order makes sense. This includes making sure interactive elements are focusable and that the focus is visible.
+
+Use appropriate heading levels: Implement proper content hierarchy using appropriate heading levels (h1, h2, h3, etc.). Start with an <h1> tag for the main heading of the page and use subsequent headings like <h2>, <h3> for subheadings.
+
+Improve semantic HTML structure: Utilize semantic HTML elements like <header>, <nav>, <main>, <article>, <section>, and <footer> to provide a better understanding of the content structure for screen readers.
+
+
 ## Positive testing:
+
+Check if appropriate aria-* attributes are present on interactive elements (e.g., navigation menu).
+
+Verify that keyboard navigation is possible and follows a logical focus order.
+
+Ensure that appropriate heading levels are used (e.g., <h1> for the main heading, <h2> for subheadings, etc.).
+
+Confirm that semantic HTML elements like <header>, <nav>, <main>, <article>, <section>, and <footer> are used correctly.
+
+**For later!**
 
 Positive tests for making a website accessible include testing that the website meets technical standards such as WCAG 2.1 Level AA, verifying that the website is designed inclusively and does not discriminate against individuals with disabilities, testing that the website design is accessible, and verifying that the business has an accessibility policy in place that is prominently displayed, regularly reviewed, and updated as needed to reflect changes in laws and standards.
 
 ## Negative tests:
+
+Check if any interactive elements are missing aria-* attributes, making them less accessible for assistive technologies.
+
+Verify if any elements are not reachable via keyboard navigation, which could hinder the user experience for keyboard-only users.
+
+Check if the heading levels are skipped or incorrectly used (e.g., jumping from <h1> to <h3> without an <h2> in between).
+
+Confirm that non-semantic HTML elements are used instead of appropriate semantic ones (e.g., using a <div> instead of a <header> or <nav>).
+
+**For later!**
 
 Negative tests for making a website accessible include testing that the website does not meet technical standards, verifying that the website design is exclusive and discriminatory against individuals with disabilities, testing that the website design is not accessible, and verifying that the business does not have an accessibility policy in place or that the policy is not regularly reviewed and updated to reflect changes in laws and standards. These negative tests can help businesses identify areas of non-compliance and take corrective measures.
 
