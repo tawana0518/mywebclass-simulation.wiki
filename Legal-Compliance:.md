@@ -10,15 +10,36 @@ Legal compliance for a webpage refers to ensuring that the webpage complies with
 
 * Obtain explicit user consent: Implement a cookie consent banner or pop-up that informs users of the use of cookies and requires their explicit consent before any cookies are stored. This can be achieved using a JavaScript library such as Cookie Consent or any other similar tools.
 
+Privacy Policy: Comprehensive policy covering information collection, usage, sharing, security, accessibility, data retention, user rights, and updates.
+
+Cookie Consent: Privacy pop-up informs users about privacy practices and requests consent for cookies and data storage.
+
+Accessible Content: Semantic HTML, ARIA attributes, and proper heading structure implemented for accessibility.
+
+GDPR & Regional Regulations: Ensure compliance with GDPR and other regulations depending on the target audience and location.
 
 **Google Analytics Consent:** Google Analytics is a web analytics tool that allows website owners to track user behavior on their website. However, since Google Analytics collects user data, it is subject to GDPR and requires user consent. Google analytics is in privacy policy. 
 
-Requirements:
 
 * Include a cookie policy: Create a cookie policy that explains the use of cookies, including Google Analytics cookies, and how users can control their use. This can be a standalone page or a section on the website's footer.
 
-* Use the Google Analytics cookie consent feature: This feature adds a banner or pop-up to your website that requires user consent before any data is collected. The banner or pop-up can be customized to fit your website's design and branding.
+**Positive tests:**
 
+Check if the Privacy Policy page exists and is accessible from the main page.
+
+Validate that the Privacy Policy page contains clear sections about information collection, usage, sharing, security, accessibility, data retention, user rights, and updates.
+
+Ensure that the main page and Privacy Policy page have proper heading structure and use semantic HTML for accessibility.
+
+**Negative tests:**
+
+Check if there is a privacy pop-up or cookie consent banner on the main page or the Privacy Policy page. (Expected: Not present)
+
+Verify if the provided HTML files explicitly mention or implement GDPR or other regional regulations. (Expected: Not present)
+
+Check if ARIA attributes are used in the main page and Privacy Policy page. (Expected: Not present)
+
+Ensure that the main page and Privacy Policy page contain proper implementation for all regional regulations. (Expected: Not fully implemented, as this requires legal consultation)
 
 ## Privacy Policy example:
 
