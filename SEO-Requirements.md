@@ -4,9 +4,9 @@ SEO (Search Engine Optimization) aims to enhance a website's visibility and rank
 
 # What is the business requirement for SEO?
 
-1. Use of proper semantic HTML elements: <header>, , <main>:, <nav>: , <article>, <section>: <footer>: Implemented correctly for the footer.
-2. Optimize title and meta description: <title>: <meta name="description">: 
-3. Use header tags (h1, h2, h3, etc.):
+1. Use of proper semantic HTML elements:header, main, nav, article, section, and footer Implemented correctly for the footer.
+2. Optimize title and meta description: title, meta name="description"
+3. Use header tags (h1, h2, h3, etc.)
 4. Optimize URLs: Ensure that your URLs are descriptive, concise, and use hyphens to separate words.
 5. Optimize images: When adding images, make sure to include descriptive alt attributes and use proper file names to help search engines 
    understand the content of the image.
@@ -18,9 +18,9 @@ A positive test for the business requirement would involve monitoring key SEO me
 
 A successful positive test will confirm that the basic SEO practices have been effectively implemented, including:
 
-1. Verify that the <header>, <main>, <nav>, <article>, <section>, and <footer> tags are used appropriately and in the correct hierarchy.
-2. Verify that each page has a unique and descriptive <title> tag.
-3. Verify that a <meta name="description"> tag with a brief summary of the page's content is present on each page.
+1. Verify that the header, main, nav, article, section, and footer tags are used appropriately and in the correct hierarchy.
+2. Verify that each page has a unique and descriptive title tag.
+3. Verify that a meta name="description" tag with a brief summary of the page's content is present on each page.
 4. Verify that header tags (h1, h2, h3, etc.) are utilized in a hierarchical manner.
 5. Verify that URLs are descriptive, concise, and use hyphens to separate words.
 6. Verify that images have descriptive alt attributes and proper file names.
@@ -29,8 +29,8 @@ A successful positive test will confirm that the basic SEO practices have been e
 
 SEO negative tests is to identify and correct any issues with a website's HTML elements and structure that may negatively impact its search engine rankings.
 
-1. Verify that the website has no duplicate or missing <title> tags.
-2. Verify that there are no missing or empty <meta name="description"> tags.
+1. Verify that the website has no duplicate or missing title tags.
+2. Verify that there are no missing or empty meta name="description" tags.
 3. Verify that header tags are not used inappropriately (e.g., multiple h1 tags on a single page, skipping header levels).
 4. Verify that URLs do not have any special characters or unnecessary parameters.
 5. Verify that there are no images with missing or empty alt attributes.
