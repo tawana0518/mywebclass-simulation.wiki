@@ -6,23 +6,23 @@ Accessibility refers to ensuring that the webpage is designed and developed in a
 
 ## Later research: 
 
-* **Ensuring proper contrast**: Users with visual impairments may have difficulty seeing text if there is not enough contrast between the text and background. Ensuring proper contrast makes it easier for all users to read and understand the content on the webpage.
+***Ensuring proper contrast**: Users with visual impairments may have difficulty seeing text if there is not enough contrast between the text and background. Ensuring proper contrast makes it easier for all users to read and understand the content on the webpage.
 
-* **Providing captions and transcripts for multimedia content**: Users with hearing impairments may rely on captions or transcripts to understand audio or video content on the webpage.
+***Providing captions and transcripts for multimedia content**: Users with hearing impairments may rely on captions or transcripts to understand audio or video content on the webpage.
 
-* **Structuring content with headings**: Screen readers use headings to navigate the structure of a webpage. Structuring content with headings makes it easier for users with disabilities to understand the organization of the content.
+***Structuring content with headings**: Screen readers use headings to navigate the structure of a webpage. Structuring content with headings makes it easier for users with disabilities to understand the organization of the content.
 
 These are just a few examples of accessibility considerations for a basic webpage. It's important to ensure that your website is accessible to all users, regardless of their abilities or limitations.
 
 ## Business and legal Requirements for Accessibility:
 
-* **Compliance with Laws and Standards**: Businesses must ensure that their websites are in compliance with laws and accessibility standards, such as the Americans with Disabilities Act (ADA)
+***Compliance with Laws and Standards**: Businesses must ensure that their websites are in compliance with laws and accessibility standards, such as the Americans with Disabilities Act (ADA)
 
-* **Non-Discrimination**: Websites must be designed and developed in a way that does not discriminate against people with disabilities.
+***Non-Discrimination**: Websites must be designed and developed in a way that does not discriminate against people with disabilities.
 
 * **Accessible Design**: Websites must be designed with accessibility in mind, including using proper color contrasts, providing alternative text for images and videos, and ensuring that the website is navigable with a keyboard.
 
-* **Accessibility Policy**: Businesses should have an accessibility policy that outlines their commitment to accessibility.
+***Accessibility Policy**: Businesses should have an accessibility policy that outlines their commitment to accessibility.
 
 By addressing these requirements, Ensure that  the accessibility of MyWebClass.Org, making it more usable for individuals with disabilities and those using assistive technologies.
 
